@@ -4,11 +4,15 @@
 
 https://surima.netlify.app/
 
-## Descripcion
+## Descripción
 
-Landing page para Surima. Presenta contenido comercial de la marca con secciones visuales, carruseles y estructura enfocada en conversion.
+Landing page para Surima. Presenta contenido comercial de la marca con secciones visuales, carruseles y una estructura enfocada en conversión.
 
-## Tecnologias usadas
+## Rol
+
+Desarrollador web y diseñador.
+
+## Tecnologías usadas
 
 - Astro
 - Tailwind CSS
@@ -16,17 +20,31 @@ Landing page para Surima. Presenta contenido comercial de la marca con secciones
 
 ## Requisitos
 
-- Node.js 18+
+- Node.js 18.20.8 o superior (mínimo de Astro 5)
 - npm
 - Cuenta de Netlify para despliegue
 
-## Retos tecnicos
+## Retos técnicos
 
-- Crear una landing estatica con secciones visuales y carruseles.
-- Mantener una experiencia responsive con carga rapida.
-- Organizar contenido comercial en componentes sencillos.
-- Preparar despliegue en Netlify.
+- Crear una landing estática con secciones visuales y carruseles.
+- Mantener una experiencia responsive con carga rápida.
+- Organizar el contenido comercial en componentes sencillos.
+- Preparar el despliegue en Netlify.
 
-## Creditos
+## Resultado
 
-Desarrollado por Jonathan Alexis Bello Lopez.
+Sitio publicado en https://surima.netlify.app/: landing comercial con carruseles y secciones visuales.
+
+## Fecha de referencia
+
+- Primer commit del repositorio: 2024-09-24 (`40e39ae`).
+
+## Notas para portafolio
+
+- Categoría sugerida: `web`.
+- ¿Proyecto destacado? No.
+- ¿Entrada independiente? Sí, entrada independiente.
+
+## Créditos
+
+Desarrollado por Jonathan Alexis Bello López.
